@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRIME X SHADOW™ — Official Portal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: radial-gradient(circle at 20% 20%, #0f172a, #050811 65%);
+      color: #f1f5f9;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 580px;
+      background: rgba(10, 16, 31, 0.94);
+      border: 1px solid #1b2844;
+      border-top: 2px solid #22d3ee;
+      border-radius: 16px;
+      padding: 34px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+    }
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      color: #22d3ee;
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .watermark {
+      font-family: Consolas, monospace;
+      font-size: 10.5px;
+      letter-spacing: 1.4px;
+      color: #22d3ee;
+      opacity: 0.7;
+    }
+    h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #22d3ee, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p {
+      font-size: 14px;
+      color: #94a3b8;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .feat {
+      background: #111a2e;
+      border: 1px solid #1b2844;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    .feat strong { color: #22d3ee; display: block; margin-bottom: 3px; }
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn-primary, .btn-secondary {
+      flex: 1;
+      min-width: 210px;
+      text-align: center;
+      text-decoration: none;
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 13.5px;
+      transition: filter 0.15s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(90deg, #0891b2, #4f46e5);
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: #111a2e;
+      border: 1px solid #2d4470;
+      color: #e2e8f0;
+    }
+    .btn-primary:hover, .btn-secondary:hover { filter: brightness(1.1); }
+    .meta {
+      margin-top: 18px;
+      font-size: 11.5px;
+      color: #64748b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="top-row">
+      <span class="badge" id="verBadge">RELEASE v1.0.0</span>
+      <span class="watermark">Prime-X-Cybercore TM</span>
+    </div>
+    <h1>PRIME X SHADOW™</h1>
+    <p>
+      Hyper-isolated 30+ pane Windows desktop browser engineered for simultaneous independent accounts, automated trading extensions, per-pane proxies, and automatic OTA updates.
+    </p>
+    <div class="features">
+      <div class="feat"><strong>30+ Isolated Panes</strong>Separate cookies, storage &amp; history per slot</div>
+      <div class="feat"><strong>Auto-Update Ready</strong>1-click Update &amp; Restart from live host</div>
+      <div class="feat"><strong>Bot Timer Safe</strong>Zero background throttling for trading bots</div>
+      <div class="feat"><strong>Encrypted Core</strong>AES-256-GCM vault &amp; tamper protection</div>
+    </div>
+    <div class="actions">
+      <a class="btn-primary" id="installerBtn" href="./updates/Prime-X-Shadow-Setup-1.0.0.exe">
+        Download Installer (.exe)
+      </a>
+      <a class="btn-secondary" id="portableBtn" href="./updates/Prime-X-Shadow-1.0.0.exe">
+        Download Portable (.exe)
+      </a>
+    </div>
+    <div class="meta">Windows 10 / 11 (x64) • Built by Prime-X-Cybercore TM</div>
+  </div>
+  <script>
+    fetch('./updates/version.json', { cache: 'no-store' })
+      .then((r) => r.json())
+      .then((v) => {
+        document.getElementById('verBadge').textContent = 'RELEASE v' + v.version;
+        document.getElementById('installerBtn').href = v.installerFile;
+        document.getElementById('portableBtn').href = v.portableFile;
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
