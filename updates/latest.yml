@@ -1,8 +1,8 @@
 version: 1.0.2
 files:
-  - url: Prime-X-Shadow-Setup-1.0.2.exe
-    sha512: W88OA/52jcOWfLkSnHJlYHBorF8tnz+HrlS+8B5EJWU7iM2nyZo/QsxAVzDLjPfBP5SCgR8g0xwxJLQisxXOYw==
-    size: 86248694
-path: Prime-X-Shadow-Setup-1.0.2.exe
-sha512: W88OA/52jcOWfLkSnHJlYHBorF8tnz+HrlS+8B5EJWU7iM2nyZo/QsxAVzDLjPfBP5SCgR8g0xwxJLQisxXOYw==
-releaseDate: '2026-12-06T10:06:03.995Z'
+  - url: Prime-X-Cybercore-Setup-1.0.2.exe
+    sha512: jxU/dugDPeDFUnOSqMD7PD8uPKulddH0N1/rGwwnK5cnlt3rnhTrEh9bO5Us81jLU19/CfhvvLaH4qaXfUdS3Q==
+    size: 97001227
+path: Prime-X-Cybercore-Setup-1.0.2.exe
+sha512: jxU/dugDPeDFUnOSqMD7PD8uPKulddH0N1/rGwwnK5cnlt3rnhTrEh9bO5Us81jLU19/CfhvvLaH4qaXfUdS3Q==
+releaseDate: '2026-12-08T05:18:42.024Z'
