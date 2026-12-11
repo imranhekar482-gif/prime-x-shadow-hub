@@ -1,8 +1,8 @@
-version: 2.5.3
+version: 2.5.4
 files:
-  - url: Prime-X-Cybercore-Setup-2.5.3.exe
-    sha512: meV4keIOJ1F5Na9GRKhI/KMz58BeshhThTsEw+wBKiqMYKac07vIwAqp8EpXCeE2kqyjJSkGHeazoHaX8qrHUg==
-    size: 97736939
-path: Prime-X-Cybercore-Setup-2.5.3.exe
-sha512: meV4keIOJ1F5Na9GRKhI/KMz58BeshhThTsEw+wBKiqMYKac07vIwAqp8EpXCeE2kqyjJSkGHeazoHaX8qrHUg==
-releaseDate: '2026-12-11T08:50:50.160Z'
+  - url: Prime-X-Cybercore-Setup-2.5.4.exe
+    sha512: V1Z+QXvi5pAFKo1rK4WeU4ncYaokxy4TH8m2ib1BQbbeIGml9qwtYX6Js0Cxc3m2uFgQNgAf+2bmgElwNeIV8w==
+    size: 97741838
+path: Prime-X-Cybercore-Setup-2.5.4.exe
+sha512: V1Z+QXvi5pAFKo1rK4WeU4ncYaokxy4TH8m2ib1BQbbeIGml9qwtYX6Js0Cxc3m2uFgQNgAf+2bmgElwNeIV8w==
+releaseDate: '2026-12-11T14:04:07.354Z'
