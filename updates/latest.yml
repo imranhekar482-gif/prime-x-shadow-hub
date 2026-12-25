@@ -1,8 +1,8 @@
-version: 2.6.1
+version: 2.6.2
 files:
-  - url: Prime-X-Cybercore-Setup-2.6.1.exe
-    sha512: MHzcNoRI40WAbP1Pw+bjTBIBPNZPGhRw9kORvy0BtHp2CFaDxUFQxBhvRJ3LCdhRhzBO+m/DEZHu9i6KFLUttA==
-    size: 98192860
-path: Prime-X-Cybercore-Setup-2.6.1.exe
-sha512: MHzcNoRI40WAbP1Pw+bjTBIBPNZPGhRw9kORvy0BtHp2CFaDxUFQxBhvRJ3LCdhRhzBO+m/DEZHu9i6KFLUttA==
-releaseDate: '2026-12-25T06:11:49.433Z'
+  - url: Prime-X-Cybercore-Setup-2.6.2.exe
+    sha512: Tawu/0SoOnXhttOdmTroX4oMK54F488jraCRbduI7AkUhjR6549zLXp2qdmpCRaZC23fmFMznzxF/v8zXCW7fg==
+    size: 98222004
+path: Prime-X-Cybercore-Setup-2.6.2.exe
+sha512: Tawu/0SoOnXhttOdmTroX4oMK54F488jraCRbduI7AkUhjR6549zLXp2qdmpCRaZC23fmFMznzxF/v8zXCW7fg==
+releaseDate: '2026-12-25T06:38:53.629Z'
